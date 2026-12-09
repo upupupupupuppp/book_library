@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-09T12:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="page1" name="01 Context">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Пользователь&amp;#xa;сотрудник / читатель" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F1FB;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="80" y="240" width="190" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Book Library&amp;#xa;система библиотеки" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="430" y="240" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="HTTP / JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="2" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page2" name="02 Container">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="REST Client" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F1FB;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="250" width="150" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Book Service&amp;#xa;:8080" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="270" y="100" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="User Service&amp;#xa;:8081" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="270" y="250" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Loan Service&amp;#xa;:8082" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="270" y="400" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="PostgreSQL 16&amp;#xa;db_data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="250" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="HTTP" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="2" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="HTTP" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="2" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="HTTP" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="2" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="3" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="4" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="JDBC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="5" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="HTTP" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="5" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="HTTP" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="5" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page3" name="03 Component">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="BookController" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="BookAvailabilityController" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="230" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="BookRepository" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="330" y="160" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="UserController" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="UserRepository" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="330" y="400" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="LoanController&amp;#xa;HTTP client" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="650" y="250" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="LoanRepository" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#666666;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="900" y="250" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="JPA" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="2" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="JPA" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="JPA" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="5" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="JPA" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="7" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="HTTP Book" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="7" target="2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="HTTP User" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="7" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

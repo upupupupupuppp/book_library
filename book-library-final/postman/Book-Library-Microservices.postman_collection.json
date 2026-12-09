@@ -1,0 +1,94 @@
+{
+  "info": {
+    "name": "Book Library Microservices",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Book health",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/health"
+      }
+    },
+    {
+      "name": "List books",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/books"
+      }
+    },
+    {
+      "name": "Create book",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/books",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"The Master and Margarita\", \"author\": \"Mikhail Bulgakov\", \"isbn\": \"978-5-04-117800-5\", \"year\": 1967, \"genre\": \"Novel\", \"available\": true}"
+        }
+      }
+    },
+    {
+      "name": "Create user",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8081/users",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Ivan Petrov\", \"email\": \"ivan.petrov@example.com\"}"
+        }
+      }
+    },
+    {
+      "name": "List users",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8081/users"
+      }
+    },
+    {
+      "name": "Create loan",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8082/loans",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"userId\": 1, \"bookId\": 1}"
+        }
+      }
+    },
+    {
+      "name": "List loans",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8082/loans"
+      }
+    },
+    {
+      "name": "Return loan",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8082/loans/1/return"
+      }
+    }
+  ]
+}

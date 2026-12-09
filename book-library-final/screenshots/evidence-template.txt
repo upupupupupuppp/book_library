@@ -1,0 +1,21 @@
+Заполнить после фактического запуска проекта.
+
+1. Команда: docker compose up --build -d
+Вывод:
+
+2. Команда: docker compose ps
+Вывод:
+
+3. Health checks:
+curl http://localhost:8080/health
+curl http://localhost:8081/health
+curl http://localhost:8082/health
+Вывод:
+
+4. Сценарий:
+bash scripts/demo.sh
+Вывод:
+
+5. Проверка сохранения данных:
+Создать тестовые данные, выполнить docker compose down, затем docker compose up -d и повторить GET /books и GET /users.
+Результат:
